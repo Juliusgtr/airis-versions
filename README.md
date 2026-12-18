@@ -1,7 +1,7 @@
 # Papan Versi Aplikasi Airis-chan
 
 File `versions.json` adalah papan pengumuman versi terbaru Manga-chan♪,
-Unduh-chan♪, Video-chan♪, Foto-chan♪, dan Speed-chan♪. Tombol **Cek Update** di
+Unduh-chan♪, Video-chan♪, Foto-chan♪, Speed-chan♪, dan Awan-chan♪. Tombol **Cek Update** di
 Pengaturan tiap aplikasi membaca file ini, lalu tombol unduhnya membuka
 folder Gofile resmi: https://gofile.io/d/TYbrkKce
 
@@ -15,4 +15,4 @@ Setelah versi baru terunggah ke Gofile, jalankan helper lokal:
 python3 ~/workspace/custom-connectors/custom.github/bin/update_versions.py --app manga --version 1.9 --file MangaChan-v1.9.apk
 ```
 
-Pilihan `--app`: `manga`, `unduh`, `video`, `foto`, `speedchan`.
+Pilihan `--app`: `manga`, `unduh`, `video`, `foto`, `speedchan`, `awanchan`.
