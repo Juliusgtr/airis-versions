@@ -30,6 +30,13 @@
       "file": "VideoChan-v2.6.apk",
       "name": "Video-chan♪",
       "version": "2.6"
+    },
+    "awanchan": {
+      "name": "Awan-chan♪",
+      "version": "3.5",
+      "file": "AwanChan-v3.5.apk",
+      "download": "https://gofile.io/d/TYbrkKce",
+      "notes": "Rilis pertama Awan-chan♪ Cloud pribadi gratis pakai Telegram: folder rapi kayak Drive, pratinjau foto/video, upload dan download cepat, file besar tanpa batas 2 GB."
     }
   }
 }
