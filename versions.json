@@ -13,11 +13,11 @@
       "version": "2.1"
     },
     "speedchan": {
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/speedchan-v2.5/SpeedChan-v2.5.apk",
-      "file": "SpeedChan-v2.5.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/speedchan-v2.6/SpeedChan-v2.6.apk",
+      "file": "SpeedChan-v2.6.apk",
       "name": "Speed-chan♪",
-      "version": "2.5",
-      "notes": "Upload tidak sekejap lagi, angka live halus dan jujur 💕"
+      "version": "2.6",
+      "notes": "Akurasi ukur lebih jujur: upload terkonfirmasi server, ping beban median, angka lebih smooth 💕"
     },
     "unduh": {
       "download": "https://gofile.io/d/TYbrkKce",
