@@ -35,10 +35,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.8",
-      "file": "AwanChan-v3.8.apk",
-      "download": "https://gofile.io/d/TYbrkKce",
-      "notes": "Unduhan kini mengikuti folder awan (DCIM/Camera tetap DCIM/Camera), menu donasi Dukung Young Jerry via Trakteer."
+      "version": "3.9",
+      "file": "AwanChan-v3.9.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.9/AwanChan-v3.9.apk",
+      "notes": "Render aman Android 10 ke bawah, statistik rincian per folder, donasi Dukung Young Jerry 💕"
     }
   }
 }
