@@ -35,10 +35,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.6",
-      "file": "AwanChan-v3.6.apk",
+      "version": "3.7",
+      "file": "AwanChan-v3.7.apk",
       "download": "https://gofile.io/d/TYbrkKce",
-      "notes": "Indeks lebih aman dan hemat 50%, resume download lebih bersih, mode pesawat lanjut tanpa error 💕"
+      "notes": "Auto upload kini mencerminkan struktur folder HP (DCIM/Camera tetap DCIM/Camera), bisa banyak folder sumber, ada tombol Rapikan Cadangan untuk merapikan file lama."
     }
   }
 }
