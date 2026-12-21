@@ -35,10 +35,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.7",
-      "file": "AwanChan-v3.7.apk",
+      "version": "3.8",
+      "file": "AwanChan-v3.8.apk",
       "download": "https://gofile.io/d/TYbrkKce",
-      "notes": "Auto upload kini mencerminkan struktur folder HP (DCIM/Camera tetap DCIM/Camera), bisa banyak folder sumber, ada tombol Rapikan Cadangan untuk merapikan file lama."
+      "notes": "Unduhan kini mengikuti folder awan (DCIM/Camera tetap DCIM/Camera), menu donasi Dukung Young Jerry via Trakteer."
     }
   }
 }
