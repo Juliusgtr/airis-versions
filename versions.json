@@ -1,11 +1,11 @@
 {
   "apps": {
     "foto": {
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/fotochan-v2.3/FotoChan-v2.3.apk",
-      "file": "FotoChan-v2.3.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/fotochan-v2.4/FotoChan-v2.4.apk",
+      "file": "FotoChan-v2.4.apk",
       "name": "Foto-chan♪",
-      "version": "2.3",
-      "notes": "Menu donasi Dukung Young Jerry via Trakteer 💕"
+      "version": "2.4",
+      "notes": "Cek update tiap aplikasi dibuka 💕"
     },
     "manga": {
       "download": "https://gofile.io/d/TYbrkKce",
