@@ -35,10 +35,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.12",
-      "file": "AwanChan-v3.12.apk",
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.12/AwanChan-v3.12.apk",
-      "notes": "Izin latar belakang sekalian di wizard pertama, kartu status di Pengaturan, panduan autostart per merek HP. Upload tetap jalan saat membuka aplikasi lain."
+      "version": "3.13",
+      "file": "AwanChan-v3.13.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.13/AwanChan-v3.13.apk",
+      "notes": "Perbaikan performa: grid bertahap, thumbnail malas, panel antrean ringkas, ringan walau antrean terjeda."
     }
   }
 }
