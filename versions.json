@@ -35,10 +35,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.10",
-      "file": "AwanChan-v3.10.apk",
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.10/AwanChan-v3.10.apk",
-      "notes": "Cek update tiap aplikasi dibuka 💕"
+      "version": "3.11",
+      "file": "AwanChan-v3.11.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.11/AwanChan-v3.11.apk",
+      "notes": "Tombol Rapikan Cadangan sembunyi otomatis bila sudah kosong ☁️"
     }
   }
 }
