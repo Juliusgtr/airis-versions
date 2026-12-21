@@ -1,11 +1,11 @@
 {
   "apps": {
     "foto": {
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/fotochan-v2.2/FotoChan-v2.2.apk",
-      "file": "FotoChan-v2.2.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/fotochan-v2.3/FotoChan-v2.3.apk",
+      "file": "FotoChan-v2.3.apk",
       "name": "Foto-chan♪",
-      "version": "2.2",
-      "notes": "Garis glitch Android 10/Realme C3 diperbaiki, kartu credit, Tes Mandiri 💕"
+      "version": "2.3",
+      "notes": "Menu donasi Dukung Young Jerry via Trakteer 💕"
     },
     "manga": {
       "download": "https://gofile.io/d/TYbrkKce",
