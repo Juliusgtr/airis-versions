@@ -57,10 +57,10 @@
     },
     "unduhchan": {
       "name": "Unduh-chan♪",
-      "version": "2.16",
-      "file": "UnduhChan-v2.16.apk",
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/unduhchan-v2.16/UnduhChan-v2.16.apk",
-      "notes": "Browser blokir iklan agresif ala Via + resume anti-korup ⬇️"
+      "version": "2.17",
+      "file": "UnduhChan-v2.17.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/unduhchan-v2.17/UnduhChan-v2.17.apk",
+      "notes": "Deteksi video ala IDM + unduh streaming m3u8 jadi satu file ⬇️"
     }
   }
 }
