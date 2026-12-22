@@ -53,6 +53,13 @@
       "file": "PdfChan-v1.0.apk",
       "download": "https://gofile.io/d/TYbrkKce",
       "notes": "Baru! Baca, cari teks, tanda tangan, isi formulir, coret PDF — ringan tanpa iklan 📄"
+    },
+    "unduhchan": {
+      "name": "Unduh-chan♪",
+      "version": "2.16",
+      "file": "UnduhChan-v2.16.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/unduhchan-v2.16/UnduhChan-v2.16.apk",
+      "notes": "Browser blokir iklan agresif ala Via + resume anti-korup ⬇️"
     }
   }
 }
