@@ -35,10 +35,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.16",
-      "file": "AwanChan-v3.16.apk",
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.16/AwanChan-v3.16.apk",
-      "notes": "Folder pulih otomatis saat login di HP baru ☁️"
+      "version": "3.17",
+      "file": "AwanChan-v3.17.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.17/AwanChan-v3.17.apk",
+      "notes": "Deteksi channel jelas bila bot dipakai HP lain ☁️"
     },
     "catatchan": {
       "name": "Catat-chan♪",
