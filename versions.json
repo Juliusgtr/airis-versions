@@ -39,6 +39,13 @@
       "file": "AwanChan-v3.15.apk",
       "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.15/AwanChan-v3.15.apk",
       "notes": "Cegah folder duplikat saat upload folder"
+    },
+    "catatchan": {
+      "name": "Catat-chan♪",
+      "version": "1.0",
+      "file": "CatatChan-v1.0.apk",
+      "download": "https://gofile.io/d/TYbrkKce",
+      "notes": "Baru! Catat pengeluaran harian, ketahuan uang habis ke mana 🌸"
     }
   }
 }
