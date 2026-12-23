@@ -61,6 +61,13 @@
       "file": "UnduhChan-v2.20.apk",
       "download": "https://github.com/Juliusgtr/airis-versions/releases/download/unduhchan-v2.20/UnduhChan-v2.20.apk",
       "notes": "Ramah font besar: tombol berlabel, info 2 baris, form ingat pilihan ⬇️"
+    },
+    "videocompressor": {
+      "name": "Video Compressor-chan♪",
+      "version": "1.3",
+      "file": "VideoCompressorChan-v1.3.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/videocompressorchan-v1.3/VideoCompressorChan-v1.3.apk",
+      "notes": "Baru! Kompres video sekali ketuk untuk WhatsApp/Facebook/TikTok, preset Paling Kompatibel, menu ringkas 🎬"
     }
   }
 }
