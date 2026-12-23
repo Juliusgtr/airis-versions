@@ -57,10 +57,10 @@
     },
     "unduhchan": {
       "name": "Unduh-chan♪",
-      "version": "2.19",
-      "file": "UnduhChan-v2.19.apk",
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/unduhchan-v2.19/UnduhChan-v2.19.apk",
-      "notes": "Tampilan ringkas ala 1DM: form buka-tutup, kartu 1 baris, ketuk kartu untuk detail ⬇️"
+      "version": "2.20",
+      "file": "UnduhChan-v2.20.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/unduhchan-v2.20/UnduhChan-v2.20.apk",
+      "notes": "Ramah font besar: tombol berlabel, info 2 baris, form ingat pilihan ⬇️"
     }
   }
 }
