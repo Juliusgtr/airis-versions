@@ -36,10 +36,10 @@
     },
     "awanchan": {
       "name": "Awan-chan♪",
-      "version": "3.17",
-      "file": "AwanChan-v3.17.apk",
-      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.17/AwanChan-v3.17.apk",
-      "notes": "Deteksi channel jelas bila bot dipakai HP lain ☁️"
+      "version": "3.20",
+      "file": "AwanChan-v3.20.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/awanchan-v3.20/AwanChan-v3.20.apk",
+      "notes": "Pencarian diperbaiki dan disempurnakan: ketuk folder hasil pencarian terbuka, saringan Folder/Foto/Video/File, urut, sorot kata, riwayat, pilih banyak, Buka Lokasi, anti ketuk mati ☁️"
     },
     "catatchan": {
       "name": "Catat-chan♪",
