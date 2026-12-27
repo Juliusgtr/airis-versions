@@ -68,6 +68,13 @@
       "file": "VideoCompressorChan-v1.3.apk",
       "download": "https://github.com/Juliusgtr/airis-versions/releases/download/videocompressorchan-v1.3/VideoCompressorChan-v1.3.apk",
       "notes": "Baru! Kompres video sekali ketuk untuk WhatsApp/Facebook/TikTok, preset Paling Kompatibel, menu ringkas 🎬"
+    },
+    "memochan": {
+      "name": "Memo-chan♪",
+      "version": "1.5",
+      "file": "MemoChan-v1.5.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/memochan-v1.5/MemoChan-v1.5.apk",
+      "notes": "Daftar centang tidak kepotong, notifikasi pink, pengingat lewat dicoret, pencarian semua tab 🌸"
     }
   }
 }
