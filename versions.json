@@ -50,10 +50,10 @@
     },
     "pdfchan": {
       "name": "Pdf-chan♪",
-      "version": "1.0",
-      "file": "PdfChan-v1.0.apk",
-      "download": "https://gofile.io/d/TYbrkKce",
-      "notes": "Baru! Baca, cari teks, tanda tangan, isi formulir, coret PDF — ringan tanpa iklan 📄"
+      "version": "1.1",
+      "file": "PdfChan-v1.1.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/releases/download/pdfchan-v1.1/PdfChan-v1.1.apk",
+      "notes": "Perbaikan fatal: PDF tidak lagi disalin permanen ke data aplikasi (salinan lama dibersihkan otomatis), dan buka dari file manager tanpa izin tidak lagi gagal EACCES 📄"
     },
     "unduhchan": {
       "name": "Unduh-chan♪",
