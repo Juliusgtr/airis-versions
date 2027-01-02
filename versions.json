@@ -82,6 +82,13 @@
       "file": "VideoChanPlus-v1.2.apk",
       "download": "https://github.com/Juliusgtr/airis-versions/releases/download/videochanplus-v1.2/VideoChanPlus-v1.2.apk",
       "notes": "Baru! Terjemahan subtitle langsung saat menonton, ketuk ikon bendera 🇮🇩 menu ringkas 🎬"
+    },
+    "vpnchan": {
+      "name": "VPN-chan♪",
+      "version": "1.2",
+      "file": "VpnChan-v1.2.apk",
+      "download": "https://github.com/Juliusgtr/airis-versions/raw/main/VpnChan.apk",
+      "notes": "Baru! VPN WireGuard config mandiri: impor file/QR/tempel, config terenkripsi di HP, notifikasi data+kecepatan+durasi 🛡️"
     }
   }
 }
